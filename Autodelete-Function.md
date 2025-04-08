@@ -1,4 +1,4 @@
-#Autodelete Function
+<h1>Autodelete Function</h1>
 
 The bot provides an build in "Autodelete"-feature. <br>
 This feature comes with following commands:<br>
