@@ -1,6 +1,6 @@
-<h1>Autodelete Function</h1>
+<h1>AutoDelete Function</h1>
 
-The bot provides an build in "Autodelete"-feature. <br>
+The bot provides an build in "AutoDelete"-feature. <br>
 This feature comes with following commands:<br>
 `/autodelset` - to set an AutoDelete <br>
 `/autodelremove` - to remove a AutoDelete <br>
